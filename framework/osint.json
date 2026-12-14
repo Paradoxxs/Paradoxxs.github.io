@@ -65,9 +65,9 @@
     {
     "children": [
         {
-            "name":"usersearch.org",
-            "description":"links directly to the user profile",
-            "url":"https://usersearch.org/index.php"
+            "name":"UserSearch (freemium)",
+            "description":"Username, email and phone research through public sources and integrated premium data in one platform. Some username searches need no account; full access requires an account and premium data is paid.",
+            "url":"https://usersearch.com/"
         },
         {
             "name":"whatsmyname",
